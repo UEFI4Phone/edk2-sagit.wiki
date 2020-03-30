@@ -11,7 +11,7 @@ Dependency:DALSys
 # SPIDxe  
 Description:Driver providing access to the SPI bus  
 Dependency:DALSys DALTLMM (ArchTimer/QTimer/Clock?)  
-#SPMIDxe  
+# SPMIDxe   
 Description:Driver providing access to the System Power Management Interface  
 Dependency:N/A (DALSys?)  
 # I2CDxe  
