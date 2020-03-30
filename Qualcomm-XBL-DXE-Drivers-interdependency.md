@@ -11,9 +11,24 @@ Dependency:DALSys
 # SPIDxe  
 Description:Driver providing access to the SPI bus  
 Dependency:DALSys DALTLMM (ArchTimer/QTimer/Clock?)  
+#SPMIDxe  
+Description:Driver providing access to the System Power Management Interface  
+Dependency:N/A (DALSys?)  
 # I2CDxe  
 Description:Driver providing access to the I2C bus  
 Dependency:DALSys DALTLMM (ArchTimer/QTimer/Clock?)  
+# HWIODxe  
+Description:Driver providing access to various I/Os  
+Dependency:DALSys  
+# ChipInfoDxe  
+Description:Driver providing chipset information    
+Dependency:DALSys HWIODxe  
+# UsbConfigDxe  
+Description:Driver configuring USB controller  
+Dependency:ChipInfoDxe  
+# UsbDeviceDxe  
+Description:Driver provides USBDeviceProtocol  
+Dependency:USB function driver  
 # UFSDxe  
 Description:UFS storage driver  
 Dependency:N/A(QTimer?)  
